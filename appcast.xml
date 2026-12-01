@@ -8,6 +8,25 @@
 
         <!-- Latest version -->
         <item>
+            <title>Version 1.12.1</title>
+            <description><![CDATA[
+                <h2>What's New in 1.12.1</h2>
+                <ul>
+                    <li>Show only open tasks in Octo task search.</li>
+                    <li>Update Sparkle to 2.9.2, including upstream security fixes.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Tue, 01 Dec 2026 16:03:12 +0100</pubDate>
+            <sparkle:version>81</sparkle:version>
+            <sparkle:shortVersionString>1.12.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/LdesignMedia/clickup-timer-updates/raw/main/downloads/ClickUpTimer-1.12.1.zip"
+                sparkle:edSignature="qxvQ6CQA5YGEhReoxF3UHVTvop9x3HJt4YR6KGNxBmdbBOcXJa7IXPumFAz7Q82WvmoO+wZ892BZW19i/+zGBw=="
+                length="3683371"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.11.1</title>
             <description><![CDATA[
                 <h2>What's New in 1.11.1</h2>

@@ -8,6 +8,24 @@
 
         <!-- Latest version -->
         <item>
+            <title>Version 1.13.1</title>
+            <description><![CDATA[
+                <h2>What's New in 1.13.1</h2>
+                <ul>
+                    <li>Keep the Timer inbox open when you open comment links, even when your browser takes focus on another display.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Thu, 03 Dec 2026 00:17:17 +0100</pubDate>
+            <sparkle:version>84</sparkle:version>
+            <sparkle:shortVersionString>1.13.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/LdesignMedia/clickup-timer-updates/raw/main/downloads/ClickUpTimer-1.13.1.zip"
+                sparkle:edSignature="ojXDahiRJZjUtNIS4V++3Mwy830XCuO/fBBESRVBFaCmIb4uS4DmC0w9uSKbygs7xRftde5RGM0pYOlC0ns1AQ=="
+                length="3967999"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.13.0</title>
             <description><![CDATA[
                 <h2>What's New in 1.13.0</h2>

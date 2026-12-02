@@ -8,6 +8,27 @@
 
         <!-- Latest version -->
         <item>
+            <title>Version 1.13.0</title>
+            <description><![CDATA[
+                <h2>What's New in 1.13.0</h2>
+                <ul>
+                    <li>See Octo&#x27;s Unresolved, Unread and Read comment groups directly in ClickUp Timer.</li>
+                    <li>View assigned mail, mark it read or handled, and undo mail handling.</li>
+                    <li>Reply to assigned comments, resolve them, and mark Octo notifications as read.</li>
+                    <li>The Inbox badge matches Octo&#x27;s total for assigned unresolved comments, unread assigned mail, and unread reminders.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Wed, 02 Dec 2026 23:17:33 +0100</pubDate>
+            <sparkle:version>83</sparkle:version>
+            <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/LdesignMedia/clickup-timer-updates/raw/main/downloads/ClickUpTimer-1.13.0.zip"
+                sparkle:edSignature="Bngr+f/FNI1M0GZYm5H/SoJSkItw7xdfjAsFA5esfA8ArMul/B76rZxRKp4zL4JGYe78kfDG/hJC3qfR8bwbDA=="
+                length="3950402"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.12.2</title>
             <description><![CDATA[
                 <h2>What's New in 1.12.2</h2>
